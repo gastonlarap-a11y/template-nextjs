@@ -19,6 +19,7 @@
     ]
   },
   "enabledPlugins": {
-    "react-nextjs@gaston-plugins": true
+    "react-nextjs@gaston-plugins": true,
+    "ux@gaston-plugins": true
   }
 }
